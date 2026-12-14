@@ -119,7 +119,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--ink)}
  .is-pinned .step h1{font-size:clamp(27px,8vw,40px)}
  .is-pinned .step p{font-size:15.5px;line-height:1.5;margin-top:10px}
  .is-pinned .step:not(.step--hero){padding:18px 20px}
- .acts{gap:8px;margin-top:14px}.acts .btn{min-height:46px;padding:10px 13px;font-size:14.5px}
+ .acts{gap:8px;margin-top:14px}.acts .btn{min-height:46px;padding:10px 11px;font-size:14px}
 }
 @media (max-width:420px){.top__tel{font-size:14px}.logo{font-size:17px}.logo small{font-size:11px}.case summary{grid-template-columns:1fr 26px;row-gap:2px}.case__p{grid-column:1;grid-row:2}.case i{grid-column:2;grid-row:1/3}.person{grid-template-columns:80px 1fr;gap:16px}.person img{width:80px;height:100px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
