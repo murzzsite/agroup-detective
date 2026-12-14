@@ -188,12 +188,13 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/2SYUS75XV4'
     wake();
   }
   function resize() {
+    // сцену закрепляем только если текст помещается в экран
+    coast.classList.toggle('is-pinned', !reduce && innerHeight >= 540);
+    if (!pinned()) { pos = shown = 0; }
     const dpr = Math.min(devicePixelRatio || 1, 2);
     w = cv.clientWidth; h = cv.clientHeight; cv.width = w * dpr; cv.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     onScroll(); draw(performance.now());
   }
-  // сцену закрепляем только если текст помещается в экран
-  if (!reduce && innerHeight >= 540) coast.classList.add('is-pinned');
   addEventListener('scroll', onScroll, { passive: true });
   addEventListener('resize', resize);
   new IntersectionObserver(e => { visible = e[0].isIntersecting; if (visible) wake(); }).observe(coast);
