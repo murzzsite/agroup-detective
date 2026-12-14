@@ -7,7 +7,7 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/2SYUS75XV4'
   if (cookie) {
     let seen = false; try { seen = localStorage.getItem('ag_cookie') === '1'; } catch (e) {}
     // на главной показываем после первого экрана, чтобы не закрывать кнопки
-    const show = () => { if (!seen && (!document.getElementById('coast') || scrollY > innerHeight * 5)) { cookie.hidden = false; removeEventListener('scroll', show); } };
+    const show = () => { if (!seen && (!document.getElementById('coast') || document.getElementById('coast').getBoundingClientRect().bottom < innerHeight * .5)) { cookie.hidden = false; removeEventListener('scroll', show); } };
     addEventListener('scroll', show, { passive: true }); show();
     cookie.querySelector('button').onclick = () => { seen = true; cookie.hidden = true; try { localStorage.setItem('ag_cookie', '1'); } catch (e) {} };
   }
