@@ -74,9 +74,11 @@ a{color:inherit;text-underline-offset:3px}a:hover{color:var(--signal)}
 
 .team{list-style:none}
 .person{display:grid;grid-template-columns:112px 1fr;gap:24px;padding:24px 0;border-top:1px solid var(--line)}
-.person img{width:112px;height:140px;object-fit:cover;object-position:top;border-radius:4px 40px 4px 4px;background:var(--sea);filter:saturate(.75);transition:filter .4s}
-.person:hover img{filter:none}
+.person>img{width:112px;height:140px;object-fit:cover;object-position:top;border-radius:4px 40px 4px 4px;background:var(--sea);filter:saturate(.75);transition:filter .4s}
+.person:hover>img{filter:none}
 .person .role{color:var(--signal);font-weight:500;margin:4px 0 8px}
+.person--lead{grid-template-columns:168px 1fr}.person--lead>img{width:168px;height:210px}
+.person .award{font-weight:600;margin-bottom:8px}.person .medals{width:124px;height:130px;margin-top:14px;border-radius:4px;filter:none}
 
 .sec--guide{background:var(--land)}
 .guide{display:grid;grid-template-columns:260px 1fr;gap:clamp(32px,7vw,100px);align-items:center}
@@ -121,5 +123,5 @@ input:focus,select:focus,textarea:focus{border-color:var(--ink)}
  .is-pinned .step:not(.step--hero){padding:18px 20px}
  .acts{gap:8px;margin-top:14px}.acts .btn{min-height:46px;padding:10px 11px;font-size:14px}
 }
-@media (max-width:420px){.top__tel{font-size:14px}.logo{font-size:17px}.logo small{font-size:11px}.case summary{grid-template-columns:1fr 26px;row-gap:2px}.case__p{grid-column:1;grid-row:2}.case i{grid-column:2;grid-row:1/3}.person{grid-template-columns:80px 1fr;gap:16px}.person img{width:80px;height:100px}}
+@media (max-width:420px){.top__tel{font-size:14px}.logo{font-size:17px}.logo small{font-size:11px}.case summary{grid-template-columns:1fr 26px;row-gap:2px}.case__p{grid-column:1;grid-row:2}.case i{grid-column:2;grid-row:1/3}.person{grid-template-columns:80px 1fr;gap:16px}.person>img{width:80px;height:100px}.person--lead{grid-template-columns:minmax(0,1fr)}.person--lead>img{width:160px;height:200px}.person .medals{width:96px;height:auto}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
